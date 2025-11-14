@@ -1,16 +1,13 @@
-## Hi there 👋
+#About me
 
-<!--
-**huangliancheng/huangliancheng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m currently working on ... zju
+- 🌱 I’m currently learning ... 工信
+- 👯 I’m looking to collaborate on ... 大佬带带
+- 🤔 I’m looking for help with ... 电子扫盲
+- 💬 Ask me about ... 别问，不知
+- 📫 How to reach me: ... my wechat :19213885821fjk
+- 😄 Pronouns: ... 代词是何意味？原谅我英语不好
+- ⚡ Fun fact: ... 不知
+- 
+- 尝试复制表情中😀😀😀
+-
